@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Undertone: emotion analysis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <strong class="brand">Undertone</strong>
+    <div class="tools">
+      <span id="status" class="status" role="status">Connecting</span>
+      <button id="theme" class="ghost" type="button">Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="compose">
+      <h1>Hear the feeling behind a sentence.</h1>
+      <p class="lead">Write something in English. The model scores it across six emotions.</p>
+
+      <div class="field">
+        <textarea id="text" maxlength="2000" rows="5" aria-label="Sentence to analyze" placeholder="I can’t believe we actually pulled it off"></textarea>
+        <div class="field-foot">
+          <span id="count">0 / 2000</span>
+          <button id="analyze" class="primary" type="button" disabled>Analyze</button>
+        </div>
+      </div>
+      <p id="error" class="error" role="alert"></p>
+
+      <div id="examples" class="chips">
+        <button type="button">I feel so happy and excited</button>
+        <button type="button">I miss the way things used to be</button>
+        <button type="button">I am furious that they ignored me</button>
+        <button type="button">I’m scared about tomorrow’s results</button>
+      </div>
+    </section>
+
+    <section class="result" aria-live="polite">
+      <div id="orb" class="orb"><div>
+        <span id="emotion">Waiting</span>
+        <span id="confidence">for your words</span>
+      </div></div>
+      <ul id="bars"></ul>
+    </section>
+
+    <section id="history-wrap" class="history" hidden>
+      <div class="history-head">
+        <h2>Recent</h2>
+        <button id="clear" class="ghost" type="button">Clear history</button>
+      </div>
+      <ul id="history"></ul>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
