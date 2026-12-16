@@ -2,6 +2,12 @@
 
 A web app that detects the emotion in an English sentence using a BiGRU model, served with FastAPI.
 
+## Live demo
+
+🚀 **[Try Emotion Prediction](https://emotion-prediction-32cd.onrender.com)**
+
+> If the app has been idle, the first load may take a minute while the server wakes up.
+
 ## Features
 
 - Detects six emotions: sadness, joy, love, anger, fear and surprise
